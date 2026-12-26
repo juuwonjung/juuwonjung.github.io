@@ -1,0 +1,31 @@
+/* Self-hosted fonts. IBM Plex Mono (and the Inter / Caveat fallbacks) come from Google Fonts. */
+
+@font-face {
+  font-family: "General Sans";
+  src: url("../fonts/GeneralSans-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "General Sans";
+  src: url("../fonts/GeneralSans-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "General Sans";
+  src: url("../fonts/GeneralSans-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Handwriting font: Juwon Sharpie (baseline + size already matched to General Sans).
+   Uses the tuned cut; Juwon_sharpie_bold-Regular.ttf is the unscaled original. */
+@font-face {
+  font-family: "Juwon Sharpie";
+  src: local("Juwon Sharpie"), url("../fonts/JuwonSharpie-Tuned.ttf") format("truetype");
+  font-display: swap;
+}

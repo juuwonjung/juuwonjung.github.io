@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Works · Juwon Jung</title>
+<link rel="preload" href="fonts/GeneralSans-Medium.otf" as="font" type="font/otf" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter:wght@400;500&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/tokens.css?v=2">
+<link rel="stylesheet" href="css/main.css?v=88">
+</head>
+<body class="page-works">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<filter id="pencil-accent" x="-5%" y="-30%" width="110%" height="160%" color-interpolation-filters="sRGB">
+<feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0.094  0 0 0 0 0.714  0 0 0 0 0.906  0 0 0 1 0" result="c"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="4" result="w"/>
+<feDisplacementMap in="c" in2="w" scale="2.5" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="8" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -4 3.5" result="g"/>
+<feComposite in="d" in2="g" operator="in"/>
+</filter></defs></svg>
+
+<header class="site wrap">
+  <nav class="nav" aria-label="Main">
+    <a href="index.html" class="logo" aria-label="Home"></a>
+    <ul id="site-menu">
+      <li><a href="works.html" aria-current="page">Works</a></li>
+      <li><a href="index.html#about">About</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="wrap">
+  <div class="works-head">
+    <h1 class="works-h1">Works</h1>
+    <div class="works-search">
+      <svg class="works-search-icon" viewBox="0 -960 960 960" aria-hidden="true"><path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/></svg>
+      <span class="works-label">
+        <label class="label" for="works-q">SEARCH BY SKILL</label>
+        <button type="button" class="works-toggle" id="works-toggle" aria-label="Show all skills" aria-controls="works-suggest" aria-expanded="false"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M480-345 240-585l56-56 184 184 184-184 56 56-240 240Z"/></svg></button>
+      </span>
+      <div class="works-field">
+        <input id="works-q" type="search" class="works-q" placeholder="e.g. UI/UX, Animation" autocomplete="off" spellcheck="false">
+      </div>
+    </div>
+  </div>
+  <div class="works-table" role="table" aria-label="All works">
+    <div class="wrow whead label" role="row">
+      <span role="columnheader">NAME</span><span role="columnheader">CLIENT</span><span role="columnheader">DESCRIPTION</span><span role="columnheader">YEAR</span>
+    </div>
+    <a class="wrow" role="row" href="project-relational-world-model.html" data-thumb-img="img/rwm/hover-thumb.jpg" data-thumb-logo="img/rwm/microsoft.svg?v=2" data-tags="UX Research, Human Computer Interaction, A.I., World Models, Generative A.I., Animation, Video Production, Storytelling, Research, R&amp;D" data-keywords="UX Research, User Research, Human Computer Interaction, HCI, Human-Computer Interaction, A.I., AI, Artificial Intelligence, World Models, Generative A.I., Generative AI, Gen AI, Animation, Video Production, Video Design, Video, Storytelling, Research, R&amp;D"><span class="c-name" role="cell">Relational World Model</span><span class="c-client" role="cell">Microsoft Research</span><span class="c-desc" role="cell">Future of Human-centered AI World Models</span><span class="c-year" role="cell">2026</span></a>
+    <a class="wrow" role="row" href="project-waypoint.html" data-thumb-img="img/waypoint/hover-thumb.jpg" data-tags="UX Research, Inclusive Design, Product, UI/UX, Web Design, Experimental Design, System Design, Machine Learning, Data Annotation, Storytelling, Animation, Graphic Design, Human Computer Interaction, Video Production, A.I., Games, Accessibility" data-keywords="UX Research, User Research, Inclusive Design, Product, UI/UX, UX, UI, User Experience, User Interface, Web Design, Experimental Design, System Design, Machine Learning, Data Annotation, Storytelling, Animation, Graphic Design, Human Computer Interaction, HCI, Human-Computer Interaction, Video Production, Video Design, Video, A.I., AI, Artificial Intelligence, Games, Accessibility"><span class="c-name" role="cell">Waypoint</span><span class="c-client" role="cell">Self-initiated</span><span class="c-desc" role="cell">Making video games fun to play without looking</span><span class="c-year" role="cell">Ongoing</span></a>
+    <div class="wrow" role="row" data-thumb-soon data-tags="UX Research, Agentic A.I., A.I., UI/UX, Inclusive Design, Human Computer Interaction, Accessibility" data-keywords="UX Research, User Research, Agentic A.I., Agentic AI, A.I., AI, Artificial Intelligence, UI/UX, UX, UI, User Experience, User Interface, Inclusive Design, Human Computer Interaction, HCI, Human-Computer Interaction, Accessibility"><span class="c-name" role="cell">KindOS</span><span class="c-client" role="cell">Self-initiated</span><span class="c-desc" role="cell">Agentic A.I for healthy aging</span><span class="c-year" role="cell">Ongoing</span></div>
+    <a class="wrow" role="row" href="project-data-lifeboat.html" data-thumb-video="video/data-lifeboat-timeline.mp4" data-tags="Storytelling, Animation, Graphic Design, Motion Graphics, Video Production" data-keywords="Storytelling, Animation, Graphic Design, Motion Graphics, Motion Design, Video Production, Video Design, Video"><span class="c-name" role="cell">Data Lifeboat</span><span class="c-client" role="cell">Flickr Foundation</span><span class="c-desc" role="cell">Storytelling for Flickr’s archiving tool</span><span class="c-year" role="cell">2025</span></a>
+    <a class="wrow" role="row" href="project-picky.html" data-thumb-video="video/picky-short.mp4" data-tags="Robotics, Interaction Design, Machine Learning, Physical Computing, Prototyping, A.I." data-keywords="Robotics, Interaction Design, Machine Learning, Physical Computing, Prototyping, Rapid Prototyping, A.I., AI, Artificial Intelligence"><span class="c-name" role="cell">Picky</span><span class="c-client" role="cell">Self-initiated</span><span class="c-desc" role="cell">A judgemental trashcan robot</span><span class="c-year" role="cell">2024</span></a>
+    <a class="wrow" role="row" href="project-generated-family-of-man.html" data-thumb-video="video/agfom-noise-thumb.mp4" data-tags="Editorial Design, Publication Design, Research, Generative A.I., A.I., Prompt Engineering, Installation" data-keywords="Editorial Design, Print Design, Layout Design, Publication Design, Research, Generative A.I., Generative AI, Gen AI, A.I., AI, Artificial Intelligence, Prompt Engineering, Installation"><span class="c-name" role="cell">A Generated Family of Man</span><span class="c-client" role="cell">Flickr Foundation</span><span class="c-desc" role="cell">Physically capturing GenAI</span><span class="c-year" role="cell">2023</span></a>
+    <p class="works-empty" hidden>No projects match that skill or combination of skills.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <ul>
+      <li><a class="label" href="https://www.linkedin.com/in/juwon-jung-057a731b3/" target="_blank" rel="noopener noreferrer">LINKEDIN</a></li>
+      <li><a class="label" href="mailto:abuelagosha@gmail.com">EMAIL</a></li>
+    </ul>
+    <span class="label">© 2026 Juwon Jung</span>
+  </div>
+</footer>
+
+<div class="cursor" aria-hidden="true">
+  <span class="cursor-blob"></span>
+  <span class="cursor-tip"></span>
+  <span class="cursor-thumb"></span>
+</div>
+<script src="js/menu.js"></script>
+<script src="js/works-search.js?v=17"></script>
+<script src="js/cursor.js?v=10"></script>
+</body>
+</html>

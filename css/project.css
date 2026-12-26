@@ -1,0 +1,240 @@
+/* Project detail page (Figma: Portfolio-2026 → Desktop 1:271). Uses the same 12-col / 20px-gutter grid as the rest of the site. */
+
+.project { padding-top: 63px; }   /* full width inside the standard page margins */
+.project-back { display: none; }
+.project-title { font-size: var(--fs-h1); line-height: 1.3; font-weight: 500; }
+.project-intro { font-size: var(--fs-body); line-height: 1.3; max-width: 632px; margin-top: var(--space-lg); }
+
+/* Meta row */
+.project-meta {
+  display: grid; grid-template-columns: repeat(12, 1fr); column-gap: var(--space-lg); row-gap: var(--space-lg);
+  margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--color-placeholder);
+}
+.project-meta > div { display: flex; flex-direction: column; gap: var(--space-md); min-width: 0; }
+.project-meta dt { color: var(--color-text-muted); }
+.project-meta dd { font-size: var(--fs-body); line-height: 1.3; }
+.client-name { display: flex; align-items: center; gap: 8px; }
+.client-logo { height: 1em; width: auto; flex: none; }   /* inline mark sized to the text */
+.meta-client { grid-column: span 3; }
+.meta-year   { grid-column: span 2; }
+.meta-length { grid-column: span 2; }
+.meta-skills { grid-column: span 5; }
+.project-meta .tags { gap: var(--space-sm); }
+.project-meta .tag { color: var(--color-text); }
+.tag-more-item { display: none; }
+.tag-more { border: 0; font: inherit; letter-spacing: inherit; text-transform: inherit; cursor: pointer; }
+
+/* Hero + tabs */
+.project-hero { aspect-ratio: 1159 / 647; border-radius: 10px; margin-top: 40px; }
+.project-hero { position: relative; overflow: hidden; }
+.project-hero img, .project-hero video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.project .project-hero::before { display: none; }   /* number hidden once the poster fills the slot */
+.play-icon { position: relative; width: 88px; height: 88px; border-radius: 50%; background: #222; }
+.play-icon { transition: background-color .25s ease; }
+.play-icon:hover { background: #4a4a4a; }
+.project-hero img, .project-hero video { transition: transform .6s cubic-bezier(.22,1,.36,1); }
+.project-hero:hover img, .project-hero:hover video { transform: scale(1.04); }   /* slight zoom while the pointer is anywhere over the frame, icon included */
+.play-icon::after { content: ""; position: absolute; left: 50%; top: 50%; width: 30px; height: 34px; transform: translate(-38%, -50%); background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 34'%3E%3Cpath d='M5 4.5v25L26 17z' fill='%23fff' stroke='%23fff' stroke-width='5' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; }   /* white triangle with rounded corners, nudged right to look optically centered */
+.hero-caption { display: inline-flex; align-items: center; gap: 8px; margin-top: var(--space-md); color: var(--color-text-muted); transition: color .25s ease; }
+.info-icon { width: 18px; height: 18px; flex: none; filter: url(#pencil-accent); }   /* same colour-pencil filter as the tab underline */
+.hero-caption:hover { color: var(--color-text); }
+.g-video { overflow: hidden; }
+.g-video video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--vx, 50%) center; }   /* keeps the frame's ratio, crops the video to fit */
+.g-video:nth-of-type(2) { --vx: 20%; }   /* placeholder 03: video nudged left inside its frame (shows more of the right side; ~36px at desktop) */
+.project .g-video::before { display: none; }   /* number hidden while a real video fills the slot */
+.g-contain { background: #f9f9f9; }   /* matches the clip's own background so the letterbox is seamless */
+.g-contain video { object-fit: contain; }   /* shrink the video to fit whole inside the frame instead of cropping */
+/* TEMPORARILY HIDDEN: Behind the Scenes on every project page (tab bar, dark card, tab content). Delete this one rule to bring it all back */
+.project-tabs, .rwm-next, #behind-the-scenes { display: none !important; }
+.project-tabs { display: flex; gap: 40px; margin-top: 72px; }
+.project-tabs button { all: unset; cursor: pointer; color: var(--color-text-inactive); transition: color .25s ease; }
+.project-tabs button[aria-selected="true"] { color: var(--color-text); }
+.project-tabs button:hover { color: var(--color-text-muted); }
+.project-tabs button[aria-selected="true"]:hover { color: var(--color-text); }
+.project-tabs button { position: relative; }
+/* Active tab gets the same pencil underline as the project-name hover on the works list (scribble.svg + #pencil-accent + drawLine) */
+.project-tabs button::after {
+  content: ""; position: absolute; left: 0; width: 100%; top: 100%; margin-top: -0.05em; height: 0.6em;
+  background: url("../img/scribble.svg") left center / auto 100% repeat-x; filter: url(#pencil-accent);
+  clip-path: inset(0 100% 0 0); pointer-events: none;
+}
+.project-tabs button[aria-selected="true"]::after { animation: drawLine .6s steps(1, end) forwards; }
+.project-tabs button:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+
+/* Overview */
+.project-overview { margin-top: 80px; }
+.project-overview h2 { font-family: "Inter Display", "Inter", var(--font-sans); font-size: 36px; line-height: 1.2; font-weight: 500; letter-spacing: -0.02em; }
+.overview-text { max-width: 552px; margin-top: var(--space-xl); display: flex; flex-direction: column; gap: 1.3em; font-size: var(--fs-body); line-height: 1.3; }
+
+/* Gallery (two-up, full, two-up) */
+.project-gallery { display: grid; grid-template-columns: repeat(12, 1fr); gap: var(--space-lg); margin-top: var(--space-xl); }
+.project-gallery .ph { border-radius: 10px; }
+.g-half   { grid-column: span 6; aspect-ratio: 570 / 423; }
+.g-full   { grid-column: 1 / -1; aspect-ratio: 1159 / 575; }
+.g-wide   { grid-column: span 6; aspect-ratio: 570 / 423; }   /* last row mirrors the first: two equal halves */
+.g-narrow { grid-column: span 6; aspect-ratio: 570 / 423; }
+
+/* Credits */
+.project-credits {
+  display: grid; grid-template-columns: repeat(12, 1fr); column-gap: var(--space-lg); row-gap: var(--space-xl);
+  margin-top: 60px; padding-bottom: 60px;   /* credits → footer gap is exactly 60px (multiple of 12); footer's own top padding is zeroed below */
+}
+.page-project footer .wrap { padding-top: 0; }
+.credit h3 { color: var(--color-text-muted); margin-bottom: var(--space-md); }
+.credit ul { list-style: none; font-size: var(--fs-small); line-height: 1.3; }
+.credit-team  { grid-column: 1 / span 5; }
+.credit-role  { grid-column: 6 / span 5; }
+.credit-tools { grid-column: 11 / span 2; }
+
+@media (max-width: 1024px) {
+  .meta-client { grid-column: span 4; } .meta-year, .meta-length { grid-column: span 4; } .meta-skills { grid-column: 1 / -1; }
+  .credit-team { grid-column: 1 / span 5; } .credit-role { grid-column: 6 / span 4; } .credit-tools { grid-column: 10 / span 3; }
+}
+@media (max-width: 720px) {
+  .project { padding-top: 20px; }
+  .project-back { display: inline-flex; align-items: center; gap: 4px; margin-bottom: 20px; margin-left: -4px; font-size: var(--fs-small); color: var(--color-text); }
+  .project-title { font-size: 32px; }
+  .project-meta > div { grid-column: span 6 !important; }
+  .project-meta .tags.expanded { flex-direction: column; align-items: flex-start; }
+  .project-meta .tag-more-item { display: block; }
+  .project-meta .tags:not(.expanded) .tag:not(.tag-more):not(:first-child) { display: none; }  .project-hero { aspect-ratio: 4 / 3; }
+  .project-overview { margin-top: 56px; }
+  .project-overview h2 { font-size: 32px; }
+  .project-gallery .ph, .gfom-fig { grid-column: 1 / -1; }
+  .project-gallery .ph { aspect-ratio: 4 / 3; }
+  .credit { grid-column: 1 / -1 !important; }
+  .project-credits { row-gap: var(--space-lg); }
+}
+
+/* Placeholder numbering (hero = 01, then gallery in order) — remove when real images land */
+.project { counter-reset: ph; }
+.project .ph { counter-increment: ph; display: grid; place-items: center; }
+.project .ph::before { content: counter(ph, decimal-leading-zero); font-size: 64px; line-height: 1; font-weight: 500; color: var(--color-text-muted); }
+
+/* Image slots (Picky) */
+.g-img { overflow: hidden; }
+.g-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.project .g-img::before { display: none; }
+
+/* YouTube embed hero */
+.project-hero iframe { position: absolute; inset: -1px; width: calc(100% + 2px); height: calc(100% + 2px); border: 0; }   /* 1px overscan, cropped by the frame, hides the subpixel edge line */
+.project .project-embed::before { display: none; }
+.project .project-embed { aspect-ratio: 16 / 9; }   /* match YouTube's 16:9 so the player has no side letterbox */
+.project-embed:hover { cursor: auto; }
+
+/* TEMP: low-quality photo note (delete with the .temp-note span in project-picky.html) */
+.temp-note { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 1; color: var(--color-accent); font-size: 28px; line-height: 1.2; text-align: center; white-space: nowrap; pointer-events: none; }
+
+/* Spotlight: small horizontal press card under the hero (Picky) */
+.spotlight { display: flex; align-items: center; gap: var(--space-lg); margin-top: 36px; padding: 12px; background: var(--color-surface); border-radius: 10px; transition: background-color .25s ease; }
+.spotlight-thumb { flex: none; width: 96px; aspect-ratio: 1; border-radius: 6px; background: var(--color-placeholder) center / cover no-repeat; }
+.spotlight-body { display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1; }
+.spotlight-top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); }   /* arrow shares the FEATURED IN row, so it centres on that label */
+.spotlight-kicker { color: var(--color-text-muted); }
+.spotlight-title { font-size: var(--fs-body); line-height: 1.3; font-weight: 500; }
+.spotlight-desc { color: var(--color-text-muted); line-height: 1.3; }
+.spotlight-arrow { flex: none; width: 20px; height: 20px; margin-block: -4px; transform: rotate(45deg); transition: transform .25s ease; }
+.spotlight:hover .spotlight-arrow { transform: rotate(45deg) translate(2px, -2px); }
+@media (max-width: 720px) { .spotlight { max-width: none; } .spotlight-thumb { width: 72px; } }
+
+/* Spotlight: layout on laptop/desktop */
+@media (min-width: 1025px) {
+  /* laptop/desktop: card sits in the right side beside the intro (row 2), left edge on the SKILLS column; DOM order stays below the meta row for tablet/mobile */
+  .project { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: var(--space-lg); }
+  .project > * { grid-column: 1 / -1; }
+  .project-intro { grid-column: 1 / span 6; grid-row: 2; max-width: none; }   /* text runs to the end of column 6 */
+  .spotlight { grid-column: 8 / -1; grid-row: 2; align-self: end; width: auto; margin: 0; }
+}
+/* A Generated Family of Man: card spans the title + intro block (top of title to bottom of intro).
+   The title (~553px) fits 7 columns from ~1083px, but the intro only stays at 2 lines from ~1157px; below 1160px fall back to the tablet stack so the card never grows with the wrapping text */
+@media (min-width: 1160px) {
+  .page-gfom .project-title { grid-column: 1 / span 7; grid-row: 1; }
+  .page-gfom .project-intro { grid-row: 2; }
+  .page-gfom .spotlight { grid-row: 1 / 3; align-self: stretch; }
+}
+@media (min-width: 1025px) and (max-width: 1159px) {
+  .page-gfom .project { display: block; }
+  .page-gfom .project-intro { max-width: 632px; }
+  .page-gfom .spotlight { margin-top: 36px; }
+}
+
+.spotlight-thumb { background-color: #fff; background-size: 80% !important; }   /* whole logo circle on white; its PNG's white corners blend in */
+
+/* MOCKUPS (project-picky-a.html / -b.html): press credit variants */
+.press-logo { flex: none; border-radius: 50%; display: block; }
+.press-arrow { flex: none; }
+/* A: PRESS field in the meta row */
+.mock-a .meta-client { grid-column: span 2; } .mock-a .meta-year { grid-column: span 1; } .mock-a .meta-length { grid-column: span 1; }
+.mock-a .meta-skills { grid-column: span 5; } .mock-a .meta-press { grid-column: span 3; }
+.press-link { display: inline-flex; align-items: center; gap: 8px; transition: color .25s ease; }
+.press-link:hover { color: var(--color-text-muted); }
+/* B: single-line pill under the hero */
+.press-pill { display: inline-flex; align-items: center; gap: 10px; margin-top: var(--space-lg); padding: 6px 14px 6px 6px; background: var(--color-surface); border-radius: 999px; font-size: var(--fs-small); transition: background-color .25s ease; }
+.press-pill .press-kicker { color: var(--color-text-muted); }
+.press-pill:hover { background: #e0e0e0; }
+.press-pill:hover .press-arrow { transform: translate(2px, -2px); }
+.press-arrow { transition: transform .25s ease; }
+@media (max-width: 1024px) { .mock-a .meta-client, .mock-a .meta-year, .mock-a .meta-length, .mock-a .meta-press { grid-column: span 4; } .mock-a .meta-skills { grid-column: 1 / -1; } }
+@media (max-width: 720px) { .press-pill .press-kicker { display: none; } }
+
+/* Spotlight, tablet & below: bigger arrow, aligned to the title row instead of the FEATURED IN label */
+@media (max-width: 1024px) {
+  .spotlight-body { display: grid; grid-template-columns: 1fr auto; column-gap: var(--space-lg); row-gap: 4px; align-content: center; }
+  .spotlight-top { display: contents; }
+  .spotlight-kicker { grid-area: 1 / 1; }
+  .spotlight-title { grid-area: 2 / 1; }
+  .spotlight-arrow { grid-area: 2 / 2; align-self: center; width: 28px; height: 28px; margin-block: -2px; }
+}
+
+/* Spotlight, mobile: arrow vertically centred on the whole card (spans both text rows) */
+@media (max-width: 720px) {
+  .spotlight-arrow { grid-area: 1 / 2 / 3 / 3; }
+}
+
+/* A Generated Family of Man: dark hero */
+.gfom-hero { background: #0b0b0b; }
+.gfom-narrow { grid-column: span 5; aspect-ratio: 472 / 423; }
+.gfom-fig { grid-column: span 5; margin: 0; display: flex; flex-direction: column; gap: var(--space-md); }
+.gfom-fig .ph { aspect-ratio: 472 / 423; }
+.gfom-capbar { display: flex; justify-content: space-between; align-items: center; gap: var(--space-md); }
+.gfom-dots { display: flex; gap: 6px; margin-left: auto; }
+.gfom-dots button { width: 10px; height: 10px; padding: 0; border: 0; border-radius: 50%; background: var(--color-border); cursor: pointer; }
+.gfom-dots button.on { background: var(--color-text); }
+.gfom-fig figcaption { font-size: var(--fs-small); line-height: 1.3; color: var(--color-text-muted); }
+.project .gfom-prompt { touch-action: pan-y; position: relative; overflow: hidden; background: var(--color-bg-alt); color: var(--color-text-on-alt); font-family: Georgia, serif; cursor: pointer; }
+.project .gfom-prompt::before { display: none; }
+.gfom-slide { position: absolute; inset: 0; display: grid; place-items: center; padding: var(--space-lg) 30px; text-align: center; opacity: 0; pointer-events: none; transition: opacity .25s ease; }
+.gfom-slide.on { opacity: 1; pointer-events: auto; transition: opacity .25s ease .25s; }   /* outgoing slide fades fully out first, then the next fades in, so the two never overlap */
+.gfom-slide p { margin: 0; font-family: inherit; transition: opacity .5s ease; }
+.gfom-slide img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .5s ease; }
+.gfom-count { position: absolute; right: var(--space-md); bottom: var(--space-md); z-index: 1; font-family: var(--font-mono); font-size: var(--fs-label); line-height: 1; color: #fff; text-shadow: 0 0 6px rgba(0,0,0,.6); pointer-events: none; }
+.gfom-prompt:hover .gfom-slide.on p { opacity: 0; }
+.gfom-prompt:hover .gfom-slide.on img { opacity: 1; }
+.gfom-slide img[src*="guatemala"] { object-position: 50% 100%; }   /* crop from the top so the bottom edge of the portrait stays aligned to the frame */
+.gfom-spreads { background: #000; }
+.gfom-spreads img { object-fit: contain; object-position: 50% 50%; }   /* keep aspect ratio, black fill matches the spreads' backdrop, centered */
+.gfom-spreads img { transform: scale(1.15); }   /* scale the publication spreads up slightly; the frame's overflow clips the overshoot */
+@media (min-width: 721px) and (max-width: 1024px) { .gfom-slide { padding: var(--space-md) 18px; } .gfom-slide p { font-size: clamp(12px, calc(2.5vw - 5px), 20px); line-height: 1.25; } }   /* tablet: half-width frame grows with the viewport (290px → 442px wide), so the prompt scales linearly with it (≈13px at 721 → 20px at 1024) to fill ~70% of the frame without clipping */
+@media (max-width: 720px) { .gfom-slide p { font-size: clamp(11px, calc(4.9vw - 4.5px), 24px); line-height: 1.25; } }   /* phone: frame is full width (272px at 320 → 672px at 720), so the prompt scales with it (≈11px at 320, 14px at 375, 17px at 430, capped at 24px) to fill ~70% of the frame without clipping */
+.gfom-body { grid-column: 1 / -1; max-width: 552px; margin: 96px 0 48px; font-size: var(--fs-body); line-height: 1.3; }   /* same text style as the overview, left-aligned under the video */
+.gfom-fig-half { grid-column: span 6; }
+.gfom-fig-half .ph { aspect-ratio: 570 / 423; }
+.gfom-fig-wide { grid-column: 1 / -1; align-self: start; }
+.gfom-fig-wide .ph { aspect-ratio: 1159 / 575; }
+.gfom-wide { align-self: start; grid-column: 1 / -1; aspect-ratio: 1159 / 575; }
+@media (max-width: 720px) { .gfom-fig-half { grid-column: 1 / -1; } }
+/* Labels sit on top of the video, above the left (original) and right (generated) photo inside it */
+.gfom-anim { background: #f2f2f2; }   /* matches the clip's own background so a subpixel seam at the bottom edge doesn't show the #D9D9D9 placeholder */
+.gfom-anim video { object-position: 50% 21%; }   /* desktop crop trims ~59px vertically; 21% balances it so caption + photo group is vertically centered in the frame */
+.gfom-anim-label { position: absolute; top: 9%; text-transform: uppercase; z-index: 1; color: var(--color-text-muted); white-space: nowrap; pointer-events: none; }
+.gfom-anim-left { left: 10%; }
+.gfom-anim-right { left: 52.2%; }
+@media (min-width: 1025px) { .page-gfom .credit-role { grid-column: 6 / span 4; } .page-gfom .credit-tools { grid-column: 10 / span 3; } }   /* role ends at col 9 so tools (long names) can start at col 10 on the same row */
+@media (max-width: 720px) { .gfom-anim { aspect-ratio: 1606 / 878 !important; background: #f2f2f2; } .gfom-anim video { object-position: 50% 50%; transform: translateY(5.7%); } .gfom-anim-label { top: 9.7%; font-size: 11px; } .gfom-narrow, .gfom-wide, .gfom-fig .ph { aspect-ratio: 4 / 3; } }   /* mobile: show the whole video frame (no side crop) so the labels stay above their photos; video + labels shift down 5.7% (the empty bottom strip is clipped, the top is filled with the video's #f2f2f2) so the caption + photo group is vertically centered */
+.gfom-hero:hover img { transform: none; }   /* no hover zoom on this hero */
+.gfom-hero img { object-position: 50% 56%; }   /* the books sit slightly below the image's centre, so shift the crop to centre them in the frame */
+.pixel-cover { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; }
+
+/* A Generated Family of Man: title underlines on card hover (the arrow keeps the base nudge) */
+.page-gfom .spotlight-title { text-decoration: underline; text-decoration-color: transparent; text-decoration-thickness: 1px; text-underline-offset: 3px; transition: text-decoration-color .25s ease; }
+.page-gfom .spotlight:hover .spotlight-title { text-decoration-color: currentColor; }

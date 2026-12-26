@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Waypoint · Juwon Jung</title>
+<link rel="preload" href="fonts/GeneralSans-Medium.otf" as="font" type="font/otf" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter:wght@400;500&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/tokens.css?v=2">
+<link rel="stylesheet" href="css/main.css?v=88">
+<link rel="stylesheet" href="css/project.css?v=52">
+<link rel="stylesheet" href="css/project-rwm.css?v=26">
+<link rel="stylesheet" href="css/project-waypoint.css?v=22">
+</head>
+<body class="page-works page-project page-waypoint">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<filter id="pencil-accent" x="-5%" y="-30%" width="110%" height="160%" color-interpolation-filters="sRGB">
+<feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0.094  0 0 0 0 0.714  0 0 0 0 0.906  0 0 0 1 0" result="c"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="4" result="w"/>
+<feDisplacementMap in="c" in2="w" scale="2.5" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="8" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -4 3.5" result="g"/>
+<feComposite in="d" in2="g" operator="in"/>
+</filter></defs></svg>
+
+<header class="site wrap">
+  <nav class="nav" aria-label="Main">
+    <a href="index.html" class="logo" aria-label="Home"></a>
+    <ul id="site-menu">
+      <li><a href="works.html">Works</a></li>
+      <li><a href="index.html#about">About</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="wrap">
+  <article class="project">
+    <a class="project-back" href="works.html"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg><span>Go back</span></a>
+    <h1 class="project-title">Waypoint</h1>
+    <p class="project-intro">The first ever video game controller designed for blind gamers. Soon to be open source.</p>
+
+    <dl class="project-meta">
+      <div class="meta-client"><dt class="label">CLIENT</dt><dd>Self-initiated</dd></div>
+      <div class="meta-year"><dt class="label">YEAR</dt><dd>2025</dd></div>
+      <div class="meta-length"><dt class="label">LENGTH</dt><dd>Ongoing</dd></div>
+      <div class="meta-skills"><dt class="label">SKILLS</dt>
+        <dd><ul class="tags label"><li class="tag">UX RESEARCH</li><li class="tag">INCLUSIVE DESIGN</li><li class="tag">EXPERIMENTAL DESIGN</li><li class="tag-more-item"><button type="button" class="tag tag-more" aria-expanded="false">+2</button></li></ul></dd>
+      </div>
+    </dl>
+
+    <a class="spotlight" href="https://www.fastcompany.com/91590559/waypoint-innovation-by-design-2026" target="_blank" rel="noopener noreferrer">
+      <span class="spotlight-thumb" role="img" aria-label="Fast Company logo"></span>
+      <span class="spotlight-body">
+        <span class="spotlight-top"><span class="label spotlight-kicker">FEATURED ON FAST COMPANY</span><svg class="spotlight-arrow" xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 -960 960 960" width="24" fill="currentColor" aria-hidden="true"><path d="M440-160v-487L216-423l-56-57 320-320 320 320-56 57-224-224v487h-80Z"/></svg></span>
+        <span class="spotlight-title">Winner of Student Category, Innovation by Design 2026</span>
+      </span>
+    </a>
+
+    <div class="project-hero project-embed">
+      <iframe src="https://www.youtube.com/embed/Zz-IdZbkld0?autoplay=1&amp;mute=1&amp;playsinline=1&amp;rel=0" title="Waypoint video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <div class="rwm-panel" id="overview">
+      <section>
+        <h2 class="rwm-h2">Overview</h2>
+        <div class="rwm-copy">
+          <p>0.0000001% of video games are fully playable by blind gamers, rarely including mainstream games like Super Mario or Minecraft.</p>
+          <p>One of the <strong>biggest barriers is navigation</strong>: knowing where you are and which way to go.</p>
+          <p>Co-designed with blind gamers, Waypoint reads the game screen in real time through an external camera, and guides players through tactile and audio cues from the controller.</p>
+        </div>
+      </section>
+
+      <section aria-label="The three parts of Waypoint">
+        <ol class="wp-three">
+          <li><div class="wp-part"><img src="img/waypoint/controller.png" alt="Front of the translucent controller, with black sticks and buttons"></div><p class="label rwm-muted">01</p><h3>Controller</h3><p class="small rwm-muted">Controller with a microphone to talk to the AI agent during gameplay.</p></li>
+          <li><div class="wp-part"><img src="img/waypoint/pointer.jpg" alt="Back of the controller, showing the round black Pointer"></div><p class="label rwm-muted wp-key">02 — KEY INNOVATION</p><h3>Pointer</h3><p class="small rwm-muted">A tactile compass that gives real-time directional guidance to the target objective.</p></li>
+          <li><div class="wp-part"><img src="img/waypoint/waypoint-ai.jpg" alt="Black dome-shaped dock with a round camera in the middle"></div><p class="label rwm-muted">03</p><h3>WaypointAI</h3><p class="small rwm-muted">An AI agent and controller dock that uses a camera to ‘see’ the game, providing audio guidance.</p></li>
+        </ol>
+      </section>
+
+      <section aria-label="How the system works">
+        <div class="rwm-copy wp-intro"><p>The camera reads visual data from game screen, which is then processed by the AI agent. Whenever a user asks a question, the controller responds back through audio-tactile cues.</p></div>
+        <figure class="wp-system">
+          <svg viewBox="387 224 3066 1725" role="img" aria-label="Animated diagram: a camera watches the game screen and sends what it sees to Waypoint AI. The player asks, Take me to X. Waypoint AI sends the way to the controller, where the Pointer’s dots turn to show the direction, and the player’s move goes back to the game screen.">
+            <path data-sd="line-1" class="sd-line" data-o="snap" d="M1201.3 1292H1434.2"/>
+            <path data-sd="line-2" class="sd-line" data-o="snap" d="M1812.2 1292H1963"/>
+            <path data-sd="line-3" class="sd-line" data-o="snap" d="M2100.7 892V1155"/>
+            <path data-sd="line-4" class="sd-line" data-o="snap" d="M2236.4 1292H2655.9"/>
+            <path data-sd="line-5" class="sd-line" data-o="snap" d="M3001 1490.5V1736C3001 1742.63 2995.63 1748 2989 1748H874C867.373 1748 862 1742.63 862 1736V1609"/>
+            <path data-sd="screen" class="sd-fill" data-o="snap" d="M1129.69 1061C1142.94 1061 1153.69 1071.75 1153.69 1085V1428.89C1153.69 1442.14 1142.94 1452.89 1129.69 1452.89H880.377V1484.36H992.358C1002.75 1484.36 1011.18 1492.78 1011.18 1503.18C1011.18 1513.58 1002.75 1522 992.358 1522H725.824C715.428 1522 707 1513.58 707 1503.18C707 1492.78 715.428 1484.36 725.824 1484.36H837.377V1452.89H589C575.745 1452.89 565 1442.14 565 1428.89V1085C565 1071.75 575.745 1061 589 1061H1129.69Z"/>
+            <rect class="sd-hole" data-o="snap" x="593.5" y="1093.5" width="530.9" height="326" rx="22.5"/>
+            <g data-sd="screen-dots" fill="#2a2626"><circle cx="859.3" cy="1216" r="15.4"/><circle cx="821.4" cy="1253.2" r="15.4"/><circle cx="897.4" cy="1253.2" r="15.4"/><circle cx="859.3" cy="1289.6" r="15.4"/></g>
+            <g data-sd="camera" class="sd-fill"><path data-o="behind-camera" d="M1554 1393.5C1554 1365.61 1584.67 1343 1622.5 1343C1660.33 1343 1691 1365.61 1691 1393.5C1691 1399.15 1685.84 1403 1680.19 1403H1564.81C1559.16 1403 1554 1399.15 1554 1393.5Z"/><circle class="sd-hole" data-o cx="1623" cy="1271" r="89.5"/><circle cx="1623" cy="1271" r="89.5"/></g>
+            <circle class="sd-hole" data-o cx="1623" cy="1273" r="48.5"/><circle class="sd-hole" data-o cx="1623" cy="1273" r="36.5"/><circle cx="1623" cy="1273" r="21" fill="#1d1c1c"/>
+            <circle class="sd-hole" data-o cx="1623" cy="1205" r="6.5"/><circle data-sd="led" class="sd-led" cx="1623" cy="1205" r="6.5" opacity="0"/>
+            <g><path data-sd="logo" fill="#0e0e0e" d="M2100.46 1202.7C2051.07 1202.7 2011.04 1242.73 2011.04 1292.11C2011.04 1341.5 2051.07 1381.53 2100.46 1381.53C2149.84 1381.53 2189.87 1341.5 2189.87 1292.11V1218.7C2189.87 1209.86 2182.71 1202.7 2173.87 1202.7H2100.46Z"/><g fill="#fff"><circle cx="2115.2" cy="1258" r="12.4"/><circle cx="2086.3" cy="1291" r="12.4"/><circle cx="2115.2" cy="1324" r="12.4"/></g></g>
+            <rect class="sd-hole" data-o="snap" x="1790" y="412" width="617" height="430" rx="13"/>
+            <path data-sd="head" class="sd-fill" d="M1790 494V425C1790 417.82 1795.82 412 1803 412H2394C2401.18 412 2407 417.82 2407 425V494Z"/>
+            <path class="sd-hole" data-o="snap" d="M1790 494H2407"/>
+            <text data-sd="head-text" class="sd-head" x="1818" y="467">USER QUERY</text>
+            <text data-sd="query" class="sd-query" x="2098.5" y="692" text-anchor="middle">Take me to X</text>
+            <path data-sd="pad" class="sd-fill" data-o d="M3131.62 1111.85C3047.07 1103.57 2865.3 1091.98 2814.57 1111.85C2751.16 1136.69 2722.21 1174.41 2685.45 1404.85C2683.31 1419.57 2683.16 1451.77 2699.7 1462.81C2714.92 1472.97 2730.64 1480.57 2768.43 1479.41C2775.27 1479.2 2782.12 1478.16 2788.54 1475.79C2816.26 1465.58 2832.74 1446.8 2845.41 1423.73C2848.9 1417.38 2852.62 1410.99 2858.77 1407.15C2867.83 1401.5 2883.36 1395.05 2904.7 1392.18C2937.24 1387.79 3008.45 1376.38 3087.58 1400.12C3095.51 1402.5 3103.22 1405.94 3109.07 1411.81C3115 1417.76 3121.92 1426.66 3127.02 1438.43C3138.63 1465.2 3159.74 1480.29 3187.68 1482.13C3219.53 1484.23 3235.02 1485.82 3259.53 1467.46C3264.31 1463.88 3267.78 1458.82 3269.32 1453.05C3280.02 1412.87 3282.29 1332.07 3223.06 1166.13C3214.06 1140.92 3187.35 1117.31 3131.62 1111.85Z"/>
+            <circle class="sd-hole" data-o cx="2905.6" cy="1297" r="84.3"/><circle data-sd="pointer" class="sd-fill sd-accent" cx="2905.6" cy="1297" r="84.3"/>
+            <circle cx="2905.5" cy="1297.5" r="11.5" fill="#1c1c1c"/>
+            <g data-sd="pointer-dots" fill="#1c1c1c"><circle cx="2942.5" cy="1284" r="7.5"/><circle cx="2942.5" cy="1311" r="7.5"/></g>
+            <g data-sd="dot" visibility="hidden"><circle class="sd-dot" r="15.5"/></g>
+          </svg>
+          <canvas aria-hidden="true"></canvas>
+        </figure>
+      </section>
+
+      <section class="wp-shots" aria-label="Product and prototype photos">
+        <figure class="rwm-fig"><img class="wp-shot" src="img/waypoint/product-shot-1.jpg" alt="Over-the-shoulder view of a player holding the translucent Waypoint controller, with the black Waypoint AI dock on the table in front" loading="lazy"><figcaption class="small">Waypoint controller and AI dock in use</figcaption></figure>
+        <figure class="rwm-fig wp-slides" aria-label="Pointer prototypes, 4 photos">
+          <div class="wp-slides-track" tabindex="0" aria-label="Pointer prototype photos">
+            <img class="wp-shot" src="img/waypoint/pointer-iteration-1.jpg" alt="Two hands holding a white ball with a red arrow-shaped pointer on top">
+            <img class="wp-shot" src="img/waypoint/pointer-iteration-2.jpg" alt="Close-up of white gears inside an open black prototype, turning a small round pointer">
+            <img class="wp-shot" src="img/waypoint/pointer-iteration-3.jpg" alt="A fingertip resting on a small grey lever under a white prototype case">
+            <img class="wp-shot" src="img/waypoint/pointer-iteration-4.jpg" alt="Someone holding a black prototype controller, with a finger on the white round compass on its back">
+          </div>
+          <figcaption class="small wp-capbar"><span class="wp-captions" aria-live="polite"><span>Pointer mechanism iteration (1)</span><span hidden>Pointer mechanism iteration (2)</span><span hidden>Pointer mechanism iteration (3)</span><span hidden>Pointer mechanism iteration (4)</span></span><span class="wp-dots"><button type="button" aria-label="Photo 1 of 4" aria-current="true"></button><button type="button" aria-label="Photo 2 of 4"></button><button type="button" aria-label="Photo 3 of 4"></button><button type="button" aria-label="Photo 4 of 4"></button></span></figcaption>
+        </figure>
+      </section>
+
+      <section>
+        <h2 class="rwm-h2">Awards &amp; Recognition</h2>
+        <ul class="wp-awards">
+          <li><img class="wp-photo wp-top" src="img/waypoint/fast-company-article/390.png" srcset="img/waypoint/fast-company-article/330.png 330w, img/waypoint/fast-company-article/360.png 360w, img/waypoint/fast-company-article/390.png 390w, img/waypoint/fast-company-article/420.png 420w, img/waypoint/fast-company-article/450.png 450w, img/waypoint/fast-company-article/480.png 480w, img/waypoint/fast-company-article/510.png 510w, img/waypoint/fast-company-article/540.png 540w, img/waypoint/fast-company-article/570.png 570w, img/waypoint/fast-company-article/740.png 740w, img/waypoint/fast-company-article/1004.png 1004w" sizes="(max-width: 720px) calc(100vw - 48px), (max-width: 1024px) calc(40vw - 48px), calc(33.33vw - 54px)" alt="The Fast Company article: This AI-powered game controller could make any video game accessible to players with low vision" loading="lazy"><div class="wp-award-text"><div class="wp-award-top"><h3>Fast Company</h3></div><p class="small rwm-muted">Winner, Innovation by Design 2026 &amp;&nbsp;Linda&nbsp;Tischler&nbsp;Award</p></div></li>
+          <li><img class="wp-photo" src="img/waypoint/hult.jpg" alt="A seated audience in a large hall" loading="lazy"><div class="wp-award-text"><div class="wp-award-top"><h3>Hult Prize</h3><img src="img/waypoint/hult-logo-small-1x.png" srcset="img/waypoint/hult-logo-small-2x.png 2x, img/waypoint/hult-logo-small-3x.png 3x" alt="" width="49" height="28"></div><p class="small rwm-muted">National Finalists, Top 1,000 out of 18,000 teams</p></div></li>
+          <li><img class="wp-photo" src="img/waypoint/we-innovate.jpg" alt="Two presenters on stage beside a Waypoint slide" loading="lazy"><div class="wp-award-text"><div class="wp-award-top"><h3>WE Innovate</h3><img class="wp-imperial" src="img/waypoint/imperial-small-1x.png" srcset="img/waypoint/imperial-small-2x.png 2x, img/waypoint/imperial-small-3x.png 3x" alt="Imperial College London" width="91" height="10"></div><p class="small rwm-muted">Finalists, £7K funding secured</p></div></li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="project-credits">
+      <div class="credit credit-team"><h3 class="label">TEAM</h3>
+        <ul><li>Bana Quronfuleh</li><li>Calvin Calica</li><li>Hanming Xu</li></ul>
+      </div>
+      <div class="credit credit-role"><h3 class="label">MY ROLE</h3>
+        <ul><li>User Research</li><li>Interaction Design</li><li>Graphic Design</li><li>Film Production</li><li>Data Annotation</li></ul>
+      </div>
+      <div class="credit credit-tools"><h3 class="label">TOOLS</h3>
+        <ul><li>Adobe After Effects</li><li>Adobe Premiere Pro</li><li>Figma</li><li>Langflow</li><li>Roboflow</li></ul>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <ul>
+      <li><a class="label" href="https://www.linkedin.com/in/juwon-jung-057a731b3/" target="_blank" rel="noopener noreferrer">LINKEDIN</a></li>
+      <li><a class="label" href="mailto:abuelagosha@gmail.com">EMAIL</a></li>
+    </ul>
+    <span class="label">© 2026 Juwon Jung</span>
+  </div>
+</footer>
+
+<div class="cursor" aria-hidden="true">
+  <span class="cursor-blob"></span>
+  <span class="cursor-tip"></span>
+  <span class="cursor-thumb"></span>
+</div>
+<script src="js/menu.js"></script>
+<script src="js/cursor.js?v=10"></script>
+<script src="js/system-diagram.js?v=3"></script>
+<script>
+document.querySelectorAll('.tag-more').forEach(btn => btn.addEventListener('click', () => {
+  const list = btn.closest('.tags'), open = list.classList.toggle('expanded');
+  btn.setAttribute('aria-expanded', open);
+  btn.textContent = open ? '−' : '+' + (list.querySelectorAll('.tag:not(.tag-more)').length - 1);
+}));
+// Award card title: the full version if it fits on two lines, otherwise the short one
+(() => {
+  const el = document.querySelector('.spotlight-title'), card = el.closest('.spotlight'), full = el.textContent;
+  const versions = [full, 'Winner, Innovation by Design 2026'];
+  card.setAttribute('aria-label', 'Featured on Fast Company: ' + full);
+  const fit = () => {
+    const twoLines = parseFloat(getComputedStyle(el).lineHeight) * 2 + 1;
+    for (const v of versions) { el.textContent = v; if (el.offsetHeight <= twoLines) break; }
+  };
+  new ResizeObserver(fit).observe(card);
+  document.fonts.ready.then(fit);
+})();
+// Photo slides: the dots move the row of photos; dots and caption follow along when it is swiped
+document.querySelectorAll('.wp-slides').forEach(box => {
+  const track = box.querySelector('.wp-slides-track'), dots = [...box.querySelectorAll('.wp-dots button')], captions = [...box.querySelectorAll('.wp-captions > span')];
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  dots.forEach((dot, i) => dot.addEventListener('click', () => track.scrollTo({ left: i * track.clientWidth, behavior: calm ? 'auto' : 'smooth' })));
+  track.addEventListener('scroll', () => {
+    const now = Math.round(track.scrollLeft / track.clientWidth);
+    captions.forEach((c, i) => { if (c.hidden !== (i !== now)) c.hidden = i !== now; });
+    dots.forEach((dot, i) => i === now ? dot.setAttribute('aria-current', 'true') : dot.removeAttribute('aria-current'));
+  }, { passive: true });
+});
+</script>
+</body>
+</html>
